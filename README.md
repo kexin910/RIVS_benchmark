@@ -9,7 +9,7 @@ RIVS provides aligned LQ–HQ infrared pairs with co-registered high-quality vis
 - Two subsets: **RIVS_M3FD** (×2 SR) and **RIVS_LLVIP** (×4 SR)
 - Each sample: LQ infrared / HQ infrared / co-registered HQ visible reference
 - A physics-inspired two-stage degradation pipeline
-- A unified evaluation toolkit (9 consistency + perceptual metrics)
+- A unified evaluation toolkit (9 metrics consist of 5 consistency metrics (PSNR / SSIM / LPIPS / DISTS / FID) + 4 perceptual metrics (CLIPIQA / NIQE / MUSIQ / MANIQA))
 
 ## Dataset Statistics
 | Subset      | Task | LQ / HQ resolution      | Train  | Test |
