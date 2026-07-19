@@ -25,7 +25,7 @@ Each LQ infrared observation `x_L` is generated from its HQ counterpart `x_H` th
 x_L = ( Ψ_II( Ψ_I( x_H ) ) ) ↓r
 ```
 
-![Infrared High-Order Degradation Pipeline](figs/noise_pipline2.png)
+![Infrared High-Order Degradation Pipeline](figs/pipeline.png)
 
 - **Stage I — Imaging Degradation (Ψ_I)**: models the physical corruptions introduced during acquisition — optical/atmospheric blur, FPA-stage downsampling, compound sensor noise (Gaussian + Poisson + stripe + salt-and-pepper), and JPEG compression from the ISP.
 - **Stage II — High-order Compound Degradation (Ψ_II)**: applies a second cascaded round of blur, downsampling, noise, and JPEG compression to emulate the compounded, non-idealized corruptions.
