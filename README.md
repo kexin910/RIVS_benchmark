@@ -55,7 +55,7 @@ x_L = ( Ψ_II( Ψ_I( x_H ) ) ) ↓r
 
 
 ## Data Access 
-RIVS (LQ–HQ infrared pairs with co-registered visible references) is available at
+RIVS (LQ–HQ infrared pairs with co-registered visible references) will be released soon.
 
 
 ## Reproduce the Benchmark
